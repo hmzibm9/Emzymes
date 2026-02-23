@@ -1,0 +1,8 @@
+cryptography==41.0.7
+hashlib-pkcs
+pydantic==2.5.0
+pytest==7.4.3
+flask==3.0.0
+numpy==1.24.3
+pandas==2.0.3
+kagglehub>=0.2.0

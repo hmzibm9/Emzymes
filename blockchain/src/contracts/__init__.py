@@ -1,0 +1,3 @@
+"""
+Initialize contracts package
+"""
